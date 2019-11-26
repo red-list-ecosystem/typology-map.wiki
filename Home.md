@@ -4,6 +4,8 @@ A quick overview of the principal data
 
 **[>> Data](Data)**
 
+***
+
 ## Sitemap
 
 An overview of the content structure
