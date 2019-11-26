@@ -11,3 +11,5 @@ The main data to be visualised on the interactive map are the functional ecosyst
   * references;
   * a photo image and/or a video;
   * a diagram image summarising the description (possibly in multiple languages).
+
+![](https://iucnrle.org/static/media/uploads/page_images/.thumbnails/global_typology_2%20eng.jpg/global_typology_2%20eng-855x499.jpg)
